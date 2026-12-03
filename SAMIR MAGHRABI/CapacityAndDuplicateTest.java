@@ -14,7 +14,7 @@ import org.junit.jupiter.params.provider.ValueSource;
 
 /**
  * AREA 3 - Course capacity and duplicate enrollment.
- * Owner: Member 3
+ * Owner: samir maghrabi
  *
  * Rules under test:
  *   - a course never has more enrolled students than its capacity
